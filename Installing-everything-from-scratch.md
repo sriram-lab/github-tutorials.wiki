@@ -1,4 +1,4 @@
-## Linux
+## Installing Linux on Windows
 
 [Linux](https://en.wikipedia.org/wiki/Linux) is a powerful open-source operating system with many programs, tools, and services (ie Git). If you have never used Linux before, that's fine! This tutorial is written assuming the user (you) has zero experience using the Linux command line.
 
@@ -27,8 +27,8 @@ There are many flavors of Linux OSs, and once you have finished restarting your 
 
 `sudo apt-get update; sudo apt-get upgrade; sudo apt autoclean`
 
-### Installing Linux on MacOS
-Luckily the macOS and Linux kernels are very similar, and so most Linux commands will work on the macOS `Terminal`. However, before using Git, I recommend installing [Homebrew](https://brew.sh/), a package manager that is similar to the Ubuntu [apt](https://wiki.debian.org/Apt).
+## Considerations for macOS
+Luckily the macOS and Linux kernels are very similar, and so most Linux commands will work on the macOS `Terminal`. However, before using Git, I recommend installing [Homebrew](https://brew.sh/), a package manager that is similar to the Debian [apt](https://wiki.debian.org/Apt) package manager.
 
 1. The only step you need to download Homebrew is the following command:
 
@@ -37,5 +37,5 @@ Luckily the macOS and Linux kernels are very similar, and so most Linux commands
 
 However, I do recommend reading the [documentation](https://docs.brew.sh/) and playing around with other tools available with brew.
 
-
+## Installing Git
 
