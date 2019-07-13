@@ -1,4 +1,4 @@
-### Installing everything from scratch
+### [Installing everything from scratch](https://github.com/sriram-lab/github/wiki/Installing-everything-from-scratch)
   * Linux (Windows subsystem)
   * Git
 
