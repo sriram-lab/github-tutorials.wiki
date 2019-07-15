@@ -94,5 +94,4 @@ Congrats! We've gone over how to install Linux to our machine, and how to instal
 ## Additional reading
   * Most of the [introduction to Git was summarized from this page](https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup)
   * Super useful step-by-step guide to [installing Linux onto Windows](https://docs.microsoft.com/en-us/windows/wsl/install-win10)
-  * [Useful packages and software](https://docs.microsoft.com/en-us/windows/wsl/install-win10) for the Linux command line (some of which will be covered in the next section
-
+  * [Useful commands for the Linux terminal](https://docs.microsoft.com/en-us/windows/wsl/install-win10), some of which will be covered in the [Bare minimum Linux commands](https://github.com/sriram-lab/github/wiki/The-bare-minimum-Linux-commands) page
