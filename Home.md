@@ -4,7 +4,9 @@
 
 ### The bare minimum Linux commands
 
-### Getting started with GitHub
+### [Starting a new project with GitHub](https://github.com/sriram-lab/github/wiki/Starting-a-new-project-with-GitHub)
+
+### Contributing to an existing GitHub repository
 
 ### Everyday Git workflows
 
