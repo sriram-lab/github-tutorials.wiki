@@ -75,7 +75,4 @@ This command pushes our changes to the remote url (`origin`) onto the `master` b
   * The `master` branch is a special default branch that can be considered the main version of your code that everyone will see. It is essentially the reference project.
 
 Congrats! You made your first project and added it onto GitHub! This is the basic framework for tracking any local files in your system and adding them to a remote server. Next, we'll cover a more complex task - working on an existing project with multiple people.
-
-### Contributing to an existing project
-
   
