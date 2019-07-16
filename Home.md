@@ -2,7 +2,7 @@
   * Linux (Windows subsystem)
   * Git
 
-### The bare minimum Linux commands
+### [Linux resources](https://github.com/sriram-lab/github/wiki/Linux-resources)
 
 ### [Starting a new project with GitHub](https://github.com/sriram-lab/github/wiki/Starting-a-new-project-with-GitHub)
 
