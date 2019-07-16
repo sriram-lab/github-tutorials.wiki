@@ -5,7 +5,7 @@ In short, GitHub is a place to share code and packages with other people. It's l
 
 The real power in GitHub is that it allows us to save multiple versions of our code, and access them at any point, as long as we have saved those changes in a [`push`](https://help.github.com/en/articles/pushing-commits-to-a-remote-repository) (more on that later).
 
-We will be developing everything in this tutorial using the command line. I will be using basic Linux commands, but for a more comprehensive explanation, check out basic Linux tutorials online or the [Bare minimum Linux commands](https://github.com/sriram-lab/github/wiki/The-bare-minimum-Linux-commands) page I wrote specifically for our uses.
+We will be developing everything in this tutorial using the command line. I will be using basic Linux commands, but for a more comprehensive explanation, check out the [suggested reading](https://github.com/sriram-lab/github/wiki/Linux-resources).
 
  ### Creating a new project 
 Let's assume that you're starting from scratch - you have not even made the folder yet! To make your project folder, which we will call `test-repo`, type in the following to the Linux terminal:
