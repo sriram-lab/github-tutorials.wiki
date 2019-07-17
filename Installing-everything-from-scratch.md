@@ -13,7 +13,7 @@ Microsoft has a [very straightforward guide](https://docs.microsoft.com/en-us/wi
 
 There are many flavors of Linux OSs, and once you have finished restarting your computer, you will need to choose one to install. While I personally run a [Fedora OS](https://getfedora.org/) on my own laptop, I recommend starting with [Ubuntu](https://ubuntu.com/), and will be writing Ubuntu-specific commands for the remainder of the tutorial. 
 
-3. We're going to download Ubuntu 18.04 using the DOS command line. Search for the `Command prompt`, run as an Administrator, and download the file you need using curl:
+3. We're going to download Ubuntu 18.04 using the DOS command line. Search for the `Command prompt`, right-click and choose "run as an Administrator", and download the file you need using curl:
 
 `curl.exe -L -o ubuntu-1804.appx https://aka.ms/wsl-ubuntu-1804`
 
