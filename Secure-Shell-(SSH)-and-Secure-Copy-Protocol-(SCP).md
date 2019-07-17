@@ -60,5 +60,5 @@ You should pull up a message that will ask you to continue connecting to the mac
 We're done! Happy ssh-ing.
 
 ### Resources
-  * [How To Use SSH to Connect to a Remote Server in Ubuntu](How To Use SSH to Connect to a Remote Server in Ubuntu)
+  * [How To Use SSH to Connect to a Remote Server in Ubuntu](https://www.digitalocean.com/community/tutorials/how-to-use-ssh-to-connect-to-a-remote-server-in-ubuntu)
   * [How to Enable SSH on Ubuntu 18.04](https://linuxize.com/post/how-to-enable-ssh-on-ubuntu-18-04/)
