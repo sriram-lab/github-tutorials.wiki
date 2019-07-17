@@ -45,7 +45,9 @@ You have created your key! Next, we will place the key on the server we want to 
 
 #### Copy the public key to the remote device and logging onto a remote machine
 
-1. To copy the public key into the new machine, we can use the `ssh-copy-id` command. To use this command, you will need to know the user name you want this key associated with, and the IP address of the remote machine.
+1. To copy the public key into the new machine, we can use the `ssh-copy-id` command. To use this command, you will need to know the user name you want this key associated with, and the IP address of the remote machine. 
+
+*Note*: I used the localhost IP address as an example in the following code. If you actually try to log on using this IP address, you will return an error.
 
 `ssh-copy-id name@127.0.0.1`
 
