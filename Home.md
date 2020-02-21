@@ -1,5 +1,3 @@
-Welcome to the `github-tutorials` wiki!
-
 # Table of Contents
 
 ### [1. Installing everything from scratch](https://github.com/sriram-lab/github-tutorials/wiki/2.-Installing-everything-from-scratch)
