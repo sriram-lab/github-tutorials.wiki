@@ -9,7 +9,7 @@
   * Manipulating files and folders
   * Creating shortcuts using aliases
 
-### [3. SSH and SCP](https://github.com/sriram-lab/github/wiki/3.-Secure-Shell-(SSH)-and-Secure-Copy-Protocol-(SCP))
+### [3. SSH and SCP](https://github.com/sriram-lab/github-tutorials/wiki/3.-Secure-Shell-(SSH)-and-Secure-File-Transfer-Protocol-(SFTP))
   * What is SSH?
 
 ### [4. Starting a new project with GitHub](https://github.com/sriram-lab/github/wiki/4.-Starting-a-new-project-with-GitHub)
